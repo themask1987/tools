@@ -1,0 +1,4 @@
+CDS Manager 1.12.10 (canale stabile, 2026-12-11T08:27:24Z)
+Questo ramo e' gestito dagli script di rilascio: non modificarlo a mano.
+CDS-Manager-1.12.10-20261211082724.zip contiene CDS Manager/CDS Manager.exe (zip con la password del team).
+manifest.json e' firmato: l'app installa solo aggiornamenti con firma valida.
